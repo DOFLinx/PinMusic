@@ -11,6 +11,15 @@ Whether you want to shuffle through a collection of your favorite songs
 or build an elaborate, event-driven movie soundtrack, PinMusic gives you
 the flexibility to do either.
 
+## See PinMusic in action
+
+I've put together two short videos demonstrating how PinMusic works and how custom soundtracks can complement the gameplay and animated backglasses on my cabinet.
+
+| Overview & Feature Demonstration | Soundtrack Showcase |
+|:---:|:---:|
+| [![PinMusic Quick Overview](https://img.youtube.com/vi/CC-jkDZHVLY/hqdefault.jpg)](https://youtu.be/CC-jkDZHVLY) | [![PinMusic Soundtrack Showcase](https://img.youtube.com/vi/8YgpGgyFs1U/hqdefault.jpg)](https://youtu.be/8YgpGgyFs1U) |
+| See the application and features + Mini Player. | View what is possible across eight Pinball FX tables. |
+
 ## Download
 
 **[Download the latest version of PinMusic](https://github.com/DOFLinx/PinMusic/releases/latest)**
