@@ -15,10 +15,10 @@ the flexibility to do either.
 
 I've put together two short videos demonstrating how PinMusic works and how custom soundtracks can complement the gameplay and animated backglasses on my cabinet.
 
-| Overview & Feature Demonstration | Soundtrack Showcase |
+| Overview & Gameplay | Soundtrack Showcase |
 |:---:|:---:|
-| [![PinMusic Quick Overview](https://img.youtube.com/vi/CC-jkDZHVLY/hqdefault.jpg)](https://youtu.be/CC-jkDZHVLY) | [![PinMusic Soundtrack Showcase](https://img.youtube.com/vi/8YgpGgyFs1U/hqdefault.jpg)](https://youtu.be/8YgpGgyFs1U) |
-| See the application and features + Mini Player. | View what is possible across eight Pinball FX tables. |
+| [![PinMusic Overview & Gameplay](https://img.youtube.com/vi/dSwbUaLhv3U/hqdefault.jpg)](https://youtu.be/dSwbUaLhv3U) | [![PinMusic Soundtrack Showcase](https://img.youtube.com/vi/8YgpGgyFs1U/hqdefault.jpg)](https://youtu.be/8YgpGgyFs1U) |
+| Explore PinMusic's features, Mini Player, and before-and-after gameplay comparisons. | Experience custom soundtracks in action across eight Pinball FX tables. |
 
 ## Download
 
